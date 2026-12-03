@@ -74,7 +74,7 @@ Repo id: `display-tft-3.02inch-170x560`
       <br>
       <b>YDP302BG001-V6</b>
       <br>
-      <sub>AXS15231B · QSPI · Touch AXS15231B · <a href="./versions/YDP302BG001-V6/">Full docs →</a></sub>
+      <sub>AXS15231B · SPI · Touch AXS15231B · <a href="./versions/YDP302BG001-V6/">Full docs →</a></sub>
     </td>
   </tr>
   <tr>
@@ -96,7 +96,7 @@ Repo id: `display-tft-3.02inch-170x560`
 | YDP302B001-V6 | AXS15231B | AXS15231B | QSPI | [Full docs](./versions/YDP302B001-V6/) |
 | YDP302B002-V6 | AXS15231E | AXS15231E | QSPI | [Full docs](./versions/YDP302B002-V6/) |
 | YDP302B003-V1 | AXS15231E | AXS15231E | QSPI/SPI | [Full docs](./versions/YDP302B003-V1/) |
-| YDP302BG001-V6 | AXS15231B | AXS15231B | QSPI | [Full docs](./versions/YDP302BG001-V6/) |
+| YDP302BG001-V6 | AXS15231B | AXS15231B | SPI | [Full docs](./versions/YDP302BG001-V6/) |
 | YDP302BT003-V1A | AXS15231E | AXS15231E | QSPI/SPI | [Full docs](./versions/YDP302BT003-V1A/) |
 
 </sub>

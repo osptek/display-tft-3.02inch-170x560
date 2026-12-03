@@ -74,7 +74,7 @@
       <br>
       <b>YDP302BG001-V6</b>
       <br>
-      <sub>AXS15231B · QSPI · 触摸 AXS15231B · <a href="./versions/YDP302BG001-V6/">完整资料 →</a></sub>
+      <sub>AXS15231B · SPI · 触摸 AXS15231B · <a href="./versions/YDP302BG001-V6/">完整资料 →</a></sub>
     </td>
   </tr>
   <tr>
@@ -96,7 +96,7 @@
 | YDP302B001-V6 | AXS15231B | AXS15231B | QSPI | [完整资料](./versions/YDP302B001-V6/) |
 | YDP302B002-V6 | AXS15231E | AXS15231E | QSPI | [完整资料](./versions/YDP302B002-V6/) |
 | YDP302B003-V1 | AXS15231E | AXS15231E | QSPI/SPI | [完整资料](./versions/YDP302B003-V1/) |
-| YDP302BG001-V6 | AXS15231B | AXS15231B | QSPI | [完整资料](./versions/YDP302BG001-V6/) |
+| YDP302BG001-V6 | AXS15231B | AXS15231B | SPI | [完整资料](./versions/YDP302BG001-V6/) |
 | YDP302BT003-V1A | AXS15231E | AXS15231E | QSPI/SPI | [完整资料](./versions/YDP302BT003-V1A/) |
 
 </sub>

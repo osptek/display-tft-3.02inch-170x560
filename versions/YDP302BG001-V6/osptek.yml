@@ -3,7 +3,7 @@ category: displays
 size: "3.02"
 panel: tft
 resolution: 170x560
-interface: [qspi]
+interface: [spi]
 driver: AXS15231B
 touch: AXS15231B
 outline: 27.64 x 81.91 x 3.32 mm

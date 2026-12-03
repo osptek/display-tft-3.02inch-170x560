@@ -2,12 +2,12 @@
 
 <h1 align="center">OSPTEK 3.02″ TFT 显示屏 170×560（YDP302BG001-V6）</h1>
 
-<p align="center"><b>TFT 模组 · QSPI · AXS15231B</b></p>
+<p align="center"><b>TFT 模组 · SPI · AXS15231B</b></p>
 
 <p align="center"><a href="./README_EN.md">English</a> | 简体中文 · <a href="../../README.md">规格族索引</a></p>
 
 <p align="center">
-  <img alt="Interface: QSPI" src="https://img.shields.io/badge/Interface-QSPI-27AE60?style=flat-square" />
+  <img alt="Interface: SPI" src="https://img.shields.io/badge/Interface-SPI-27AE60?style=flat-square" />
   <img alt="Driver: AXS15231B" src="https://img.shields.io/badge/Driver-AXS15231B-E7352C?style=flat-square" />
   <img alt="Touch: AXS15231B" src="https://img.shields.io/badge/Touch-AXS15231B-F39C12?style=flat-square" />
 </p>
@@ -33,7 +33,7 @@
 | 分辨率 | 170×560 |
 | 外形尺寸 | 27.64 x 81.91 x 3.32 mm |
 | 有效显示区域 | 22.134 x 72.912 mm |
-| 接口 | QSPI |
+| 接口 | SPI |
 | 驱动 IC | AXS15231B |
 | 触摸驱动 | AXS15231B |
 
